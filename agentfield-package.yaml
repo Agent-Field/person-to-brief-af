@@ -1,0 +1,20 @@
+config_version: v1
+name: "person-to-brief-af"
+version: 0.1.0
+description: "Adaptive inbound person intelligence with verified public research and cited PDF briefs."
+author: "santoshkumarradha"
+language: python
+entrypoint:
+  start: python main.py
+  healthcheck: /health
+agent_node:
+  node_id: "person-to-brief-af"
+  default_port: 8001
+user_environment:
+  required:
+    - name: EXA_API_KEY
+      description: Exa key used for public-web search and evidence retrieval.
+      type: secret
+    - name: OPENROUTER_API_KEY
+      description: OpenRouter key used to run MiniMax M2.7 on Groq.
+      type: secret
