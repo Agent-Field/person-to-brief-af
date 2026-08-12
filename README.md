@@ -76,6 +76,8 @@ The PDF path is intentionally the first response attribute:
 
 Citation markers inside the PDF link directly to their original sources. Its source appendix prints the complete URLs, and every report links to [agentfield.ai](https://agentfield.ai) and this [GitHub repository](https://github.com/Agent-Field/person-to-brief-af).
 
+**[Open the Patrick Collison / Stripe sample brief](sample-output/patrick-collison-stripe-brief.pdf)**
+
 ## How It Works
 
 **Resolve → Plan → Research in parallel → Verify → Fill gaps → Synthesize → PDF**
